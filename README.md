@@ -6,6 +6,6 @@
 
 A brutally honest one-line restart popup for the moment you have 40 unsaved tabs open:
 
-> Restart Required to Install Updates. Your 40 unsaved tabs will be restored — mostly. The one with your actual work will return as a blank page titled 'Untitled'.
+> Restart required to update. We saved your 40 unsaved tabs in memory — yours, not ours. [Restart now] [Remind me later, forever]
 
 Run `python3 main.py` to write the line to `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default `/output`).
